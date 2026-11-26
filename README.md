@@ -1,2 +1,5 @@
-# Special-Code
-Building SpecialCode — a focused desktop coding environment for developers who want more control, freedom, and a better workflow.
+Copyright (c) 2026 SpecialCode. All rights reserved.
+
+All rights reserved. No part of this repository, including source code,
+design, logos, or documentation, may be reproduced, distributed, modified,
+or used in any form without prior written permission from SpecialCode.
